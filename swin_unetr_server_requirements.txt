@@ -1,0 +1,43 @@
+# Swin UNETR 服务器训练依赖
+# 使用命令安装: pip install -r swin_unetr_server_requirements.txt
+
+# 核心深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# 医学图像处理 - MONAI
+monai>=1.5.0
+nibabel>=5.0.0
+SimpleITK>=2.2.1
+
+# 数值计算和科学计算
+numpy<2.0.0
+scipy>=1.10.1
+pandas>=1.5.3
+scikit-learn>=1.3.0
+
+# 图像处理
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# 可视化
+matplotlib>=3.7.1
+tensorboard>=2.12.3
+
+# 深度学习工具
+einops>=0.7.0
+timm>=0.9.0
+ml-collections>=0.1.1
+
+# 工具包
+tqdm>=4.65.0
+psutil>=5.9.0
+pynvml>=11.5.0
+
+# 新增依赖项
+torchinfo>=1.8.0
+wandb>=0.15.0  # For experiment tracking (optional)
+
+# 服务器特定依赖
+joblib>=1.3.0

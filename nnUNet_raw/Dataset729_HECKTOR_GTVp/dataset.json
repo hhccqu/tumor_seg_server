@@ -1,0 +1,28 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "file_ending": ".nii.gz",
+    "name": "HECKTOR_GTVp",
+    "description": "GTVp tumour segmentation (HECKTOR2025)",
+    "reference": "",
+    "licence": "CC-BY-SA 4.0",
+    "release": "0.0",
+    "tensorImageSize": "4D",
+    "modality": {
+        "0": "CT"
+    },
+    "labels": {
+        "0": "background",
+        "1": "GTVp"
+    },
+    "numTraining": 680,
+    "numTest": 0,
+    "training": [
+        {
+            "image": "./imagesTr/CHUM-001_0000.nii.gz",
+            "label": "./labelsTr/CHUM-001.nii.gz"
+        }
+    ],
+    "test": []
+} 

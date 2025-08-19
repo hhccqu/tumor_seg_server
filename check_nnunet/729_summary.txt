@@ -1,0 +1,2202 @@
+{
+    "foreground_mean": {
+        "Dice": 0.5949638693553659,
+        "FN": 4765.705882352941,
+        "FP": 2197.404411764706,
+        "IoU": 0.45597409815060347,
+        "TN": 2477650.404411765,
+        "TP": 8188.485294117647,
+        "n_pred": 10385.889705882353,
+        "n_ref": 12954.191176470587
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.5949638693553659,
+            "FN": 4765.705882352941,
+            "FP": 2197.404411764706,
+            "IoU": 0.45597409815060347,
+            "TN": 2477650.404411765,
+            "TP": 8188.485294117647,
+            "n_pred": 10385.889705882353,
+            "n_ref": 12954.191176470587
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8108643933386201,
+                    "FN": 245,
+                    "FP": 2617,
+                    "IoU": 0.6818939646548849,
+                    "TN": 2483805,
+                    "TP": 6135,
+                    "n_pred": 8752,
+                    "n_ref": 6380
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-001.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-001.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8181892936436148,
+                    "FN": 1866,
+                    "FP": 345,
+                    "IoU": 0.6923183968828277,
+                    "TN": 2485616,
+                    "TP": 4975,
+                    "n_pred": 5320,
+                    "n_ref": 6841
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-008.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-008.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8403371462974112,
+                    "FN": 8844,
+                    "FP": 1764,
+                    "IoU": 0.7246391859619977,
+                    "TN": 2454278,
+                    "TP": 27916,
+                    "n_pred": 29680,
+                    "n_ref": 36760
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-011.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-011.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4615552167283816,
+                    "FN": 4542,
+                    "FP": 402,
+                    "IoU": 0.3000141582896786,
+                    "TN": 2485739,
+                    "TP": 2119,
+                    "n_pred": 2521,
+                    "n_ref": 6661
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-015.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-015.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6822781831019064,
+                    "FN": 58,
+                    "FP": 2642,
+                    "IoU": 0.517771030541168,
+                    "TN": 2487203,
+                    "TP": 2899,
+                    "n_pred": 5541,
+                    "n_ref": 2957
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-016.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-016.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8748622312415808,
+                    "FN": 2261,
+                    "FP": 4892,
+                    "IoU": 0.777560095780079,
+                    "TN": 2460645,
+                    "TP": 25004,
+                    "n_pred": 29896,
+                    "n_ref": 27265
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-030.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-030.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6876375641966251,
+                    "FN": 2240,
+                    "FP": 4572,
+                    "IoU": 0.5239692522711391,
+                    "TN": 2478492,
+                    "TP": 7498,
+                    "n_pred": 12070,
+                    "n_ref": 9738
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-042.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-042.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7075751163774863,
+                    "FN": 417,
+                    "FP": 4420,
+                    "IoU": 0.547478716437459,
+                    "TN": 2482113,
+                    "TP": 5852,
+                    "n_pred": 10272,
+                    "n_ref": 6269
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-056.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-056.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 2492802,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUM-065.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUM-065.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.548187839547518,
+                    "FN": 1667,
+                    "FP": 4404,
+                    "IoU": 0.3775886815665368,
+                    "TN": 2483048,
+                    "TP": 3683,
+                    "n_pred": 8087,
+                    "n_ref": 5350
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-000.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-000.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4421743889091572,
+                    "FN": 4342,
+                    "FP": 245,
+                    "IoU": 0.2838407494145199,
+                    "TN": 2486397,
+                    "TP": 1818,
+                    "n_pred": 2063,
+                    "n_ref": 6160
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-001.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-001.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7663138423594698,
+                    "FN": 3180,
+                    "FP": 1368,
+                    "IoU": 0.6211578508954603,
+                    "TN": 2480797,
+                    "TP": 7457,
+                    "n_pred": 8825,
+                    "n_ref": 10637
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-011.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-011.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6899510625460884,
+                    "FN": 802,
+                    "FP": 3823,
+                    "IoU": 0.5266605260464641,
+                    "TN": 2483031,
+                    "TP": 5146,
+                    "n_pred": 8969,
+                    "n_ref": 5948
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-034.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-034.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5464037122969838,
+                    "FN": 5742,
+                    "FP": 7552,
+                    "IoU": 0.3758978451715882,
+                    "TN": 2471501,
+                    "TP": 8007,
+                    "n_pred": 15559,
+                    "n_ref": 13749
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-037.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-037.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5955598650586833,
+                    "FN": 11397,
+                    "FP": 8624,
+                    "IoU": 0.424055002589034,
+                    "TN": 2458040,
+                    "TP": 14741,
+                    "n_pred": 23365,
+                    "n_ref": 26138
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-059.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-059.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7248747032445265,
+                    "FN": 601,
+                    "FP": 4614,
+                    "IoU": 0.5684733140256516,
+                    "TN": 2480717,
+                    "TP": 6870,
+                    "n_pred": 11484,
+                    "n_ref": 7471
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-063.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-063.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8104984348663616,
+                    "FN": 1320,
+                    "FP": 2615,
+                    "IoU": 0.6813765182186234,
+                    "TN": 2480452,
+                    "TP": 8415,
+                    "n_pred": 11030,
+                    "n_ref": 9735
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-067.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-067.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.47712927608509315,
+                    "FN": 4802,
+                    "FP": 8618,
+                    "IoU": 0.31330911323747634,
+                    "TN": 2473259,
+                    "TP": 6123,
+                    "n_pred": 14741,
+                    "n_ref": 10925
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUP-071.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUP-071.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 4242,
+                    "FP": 2594,
+                    "IoU": 0.0,
+                    "TN": 2485966,
+                    "TP": 0,
+                    "n_pred": 2594,
+                    "n_ref": 4242
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-008.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-008.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6981680353758686,
+                    "FN": 4188,
+                    "FP": 590,
+                    "IoU": 0.5362965838509317,
+                    "TN": 2482498,
+                    "TP": 5526,
+                    "n_pred": 6116,
+                    "n_ref": 9714
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-009.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-009.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5835123079464728,
+                    "FN": 2284,
+                    "FP": 2758,
+                    "IoU": 0.4119430837415442,
+                    "TN": 2484228,
+                    "TP": 3532,
+                    "n_pred": 6290,
+                    "n_ref": 5816
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-010.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-010.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6619356067822443,
+                    "FN": 6897,
+                    "FP": 201,
+                    "IoU": 0.49469637645048764,
+                    "TN": 2478755,
+                    "TP": 6949,
+                    "n_pred": 7150,
+                    "n_ref": 13846
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-013.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-013.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8214798626287855,
+                    "FN": 1000,
+                    "FP": 1859,
+                    "IoU": 0.6970435519762637,
+                    "TN": 2483365,
+                    "TP": 6578,
+                    "n_pred": 8437,
+                    "n_ref": 7578
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-016.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-016.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8477169888934595,
+                    "FN": 2452,
+                    "FP": 1250,
+                    "IoU": 0.7356847065543338,
+                    "TN": 2478796,
+                    "TP": 10304,
+                    "n_pred": 11554,
+                    "n_ref": 12756
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-019.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-019.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8828531059191603,
+                    "FN": 4511,
+                    "FP": 4775,
+                    "IoU": 0.7902748605370734,
+                    "TN": 2448525,
+                    "TP": 34991,
+                    "n_pred": 39766,
+                    "n_ref": 39502
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-027.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-027.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.005805742978189236,
+                    "FN": 11246,
+                    "FP": 1426,
+                    "IoU": 0.0029113226847116216,
+                    "TN": 2480093,
+                    "TP": 37,
+                    "n_pred": 1463,
+                    "n_ref": 11283
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-036.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-036.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5751223309608541,
+                    "FN": 15229,
+                    "FP": 53,
+                    "IoU": 0.4036292682926829,
+                    "TN": 2467177,
+                    "TP": 10343,
+                    "n_pred": 10396,
+                    "n_ref": 25572
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-041.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-041.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6336936090225563,
+                    "FN": 405,
+                    "FP": 2713,
+                    "IoU": 0.4638005159071367,
+                    "TN": 2486987,
+                    "TP": 2697,
+                    "n_pred": 5410,
+                    "n_ref": 3102
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-046.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-046.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 9795,
+                    "FP": 1388,
+                    "IoU": 0.0,
+                    "TN": 2481619,
+                    "TP": 0,
+                    "n_pred": 1388,
+                    "n_ref": 9795
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-051.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-051.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9006180108209616,
+                    "FN": 8999,
+                    "FP": 3914,
+                    "IoU": 0.8192038979040365,
+                    "TN": 2421379,
+                    "TP": 58510,
+                    "n_pred": 62424,
+                    "n_ref": 67509
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-052.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-052.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5939796989849493,
+                    "FN": 1060,
+                    "FP": 1260,
+                    "IoU": 0.42245456808563603,
+                    "TN": 2488785,
+                    "TP": 1697,
+                    "n_pred": 2957,
+                    "n_ref": 2757
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-057.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-057.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.528701087936527,
+                    "FN": 15264,
+                    "FP": 418,
+                    "IoU": 0.35934308358526024,
+                    "TN": 2468324,
+                    "TP": 8796,
+                    "n_pred": 9214,
+                    "n_ref": 24060
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-077.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-077.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8423880597014926,
+                    "FN": 2485,
+                    "FP": 6491,
+                    "IoU": 0.7276946879834967,
+                    "TN": 2459839,
+                    "TP": 23987,
+                    "n_pred": 30478,
+                    "n_ref": 26472
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-081.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-081.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.78404767647219,
+                    "FN": 26724,
+                    "FP": 1033,
+                    "IoU": 0.6448013308593,
+                    "TN": 2414657,
+                    "TP": 50388,
+                    "n_pred": 51421,
+                    "n_ref": 77112
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-087.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-087.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.08930232558139535,
+                    "FN": 1890,
+                    "FP": 68,
+                    "IoU": 0.04673807205452775,
+                    "TN": 2490748,
+                    "TP": 96,
+                    "n_pred": 164,
+                    "n_ref": 1986
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-089.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-089.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7331397945511389,
+                    "FN": 1355,
+                    "FP": 1035,
+                    "IoU": 0.578706151947823,
+                    "TN": 2487129,
+                    "TP": 3283,
+                    "n_pred": 4318,
+                    "n_ref": 4638
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-090.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-090.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8120830244625649,
+                    "FN": 293,
+                    "FP": 3763,
+                    "IoU": 0.6836193447737909,
+                    "TN": 2479982,
+                    "TP": 8764,
+                    "n_pred": 12527,
+                    "n_ref": 9057
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-094.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-094.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4383176749495127,
+                    "FN": 0,
+                    "FP": 6397,
+                    "IoU": 0.28067019003710786,
+                    "TN": 2483909,
+                    "TP": 2496,
+                    "n_pred": 8893,
+                    "n_ref": 2496
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-096.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-096.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7902533172496984,
+                    "FN": 8261,
+                    "FP": 433,
+                    "IoU": 0.6532386726228462,
+                    "TN": 2467730,
+                    "TP": 16378,
+                    "n_pred": 16811,
+                    "n_ref": 24639
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-097.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-097.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7657119724724218,
+                    "FN": 1836,
+                    "FP": 479,
+                    "IoU": 0.6203673335519843,
+                    "TN": 2486704,
+                    "TP": 3783,
+                    "n_pred": 4262,
+                    "n_ref": 5619
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-098.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-098.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6773407495695934,
+                    "FN": 21869,
+                    "FP": 2495,
+                    "IoU": 0.5121052526182991,
+                    "TN": 2442865,
+                    "TP": 25573,
+                    "n_pred": 28068,
+                    "n_ref": 47442
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-100.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-100.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7147097233764692,
+                    "FN": 14120,
+                    "FP": 5104,
+                    "IoU": 0.5560687234435618,
+                    "TN": 2449498,
+                    "TP": 24080,
+                    "n_pred": 29184,
+                    "n_ref": 38200
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/CHUS-101.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/CHUS-101.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6279059201260052,
+                    "FN": 20912,
+                    "FP": 3657,
+                    "IoU": 0.45762599615885563,
+                    "TN": 2447503,
+                    "TP": 20730,
+                    "n_pred": 24387,
+                    "n_ref": 41642
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HGJ-017.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HGJ-017.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7956023131963277,
+                    "FN": 9989,
+                    "FP": 2523,
+                    "IoU": 0.6605810704500448,
+                    "TN": 2455939,
+                    "TP": 24351,
+                    "n_pred": 26874,
+                    "n_ref": 34340
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HGJ-031.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HGJ-031.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8264273774962612,
+                    "FN": 3318,
+                    "FP": 628,
+                    "IoU": 0.7041979010494752,
+                    "TN": 2479462,
+                    "TP": 9394,
+                    "n_pred": 10022,
+                    "n_ref": 12712
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HGJ-035.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HGJ-035.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7363892659496711,
+                    "FN": 1269,
+                    "FP": 11354,
+                    "IoU": 0.582765915250876,
+                    "TN": 2462548,
+                    "TP": 17631,
+                    "n_pred": 28985,
+                    "n_ref": 18900
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HGJ-043.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HGJ-043.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.820079580185687,
+                    "FN": 2175,
+                    "FP": 4065,
+                    "IoU": 0.6950295684472899,
+                    "TN": 2472341,
+                    "TP": 14221,
+                    "n_pred": 18286,
+                    "n_ref": 16396
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HGJ-073.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HGJ-073.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8549840106075969,
+                    "FN": 10727,
+                    "FP": 4147,
+                    "IoU": 0.7467004989697041,
+                    "TN": 2434081,
+                    "TP": 43847,
+                    "n_pred": 47994,
+                    "n_ref": 54574
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HGJ-091.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HGJ-091.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6868538780790169,
+                    "FN": 21249,
+                    "FP": 7800,
+                    "IoU": 0.5230597468271299,
+                    "TN": 2431895,
+                    "TP": 31858,
+                    "n_pred": 39658,
+                    "n_ref": 53107
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HMR-005.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HMR-005.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6827048924898722,
+                    "FN": 577,
+                    "FP": 4514,
+                    "IoU": 0.5182626797880394,
+                    "TN": 2482234,
+                    "TP": 5477,
+                    "n_pred": 9991,
+                    "n_ref": 6054
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HMR-011.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HMR-011.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6944039815489197,
+                    "FN": 7358,
+                    "FP": 2712,
+                    "IoU": 0.5318674166705406,
+                    "TN": 2471291,
+                    "TP": 11441,
+                    "n_pred": 14153,
+                    "n_ref": 18799
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HMR-024.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HMR-024.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5201233494109275,
+                    "FN": 3912,
+                    "FP": 2157,
+                    "IoU": 0.3514639880316307,
+                    "TN": 2483444,
+                    "TP": 3289,
+                    "n_pred": 5446,
+                    "n_ref": 7201
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/HMR-030.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/HMR-030.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 2492802,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-004.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-004.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5511890706695901,
+                    "FN": 2401,
+                    "FP": 260,
+                    "IoU": 0.38044237485448196,
+                    "TN": 2488507,
+                    "TP": 1634,
+                    "n_pred": 1894,
+                    "n_ref": 4035
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-011.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-011.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6781255654061878,
+                    "FN": 5155,
+                    "FP": 182,
+                    "IoU": 0.5130030112236518,
+                    "TN": 2481843,
+                    "TP": 5622,
+                    "n_pred": 5804,
+                    "n_ref": 10777
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-012.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-012.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.562409720452035,
+                    "FN": 9420,
+                    "FP": 880,
+                    "IoU": 0.39121697499852237,
+                    "TN": 2475883,
+                    "TP": 6619,
+                    "n_pred": 7499,
+                    "n_ref": 16039
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-020.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-020.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 777,
+                    "FP": 4186,
+                    "IoU": 0.0,
+                    "TN": 2487839,
+                    "TP": 0,
+                    "n_pred": 4186,
+                    "n_ref": 777
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-023.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-023.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6928261916225325,
+                    "FN": 960,
+                    "FP": 1592,
+                    "IoU": 0.5300184162062616,
+                    "TN": 2487372,
+                    "TP": 2878,
+                    "n_pred": 4470,
+                    "n_ref": 3838
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-027.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-027.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6598855689764781,
+                    "FN": 2370,
+                    "FP": 840,
+                    "IoU": 0.49240986717267554,
+                    "TN": 2486478,
+                    "TP": 3114,
+                    "n_pred": 3954,
+                    "n_ref": 5484
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-030.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-030.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.21205148933524035,
+                    "FN": 12599,
+                    "FP": 72,
+                    "IoU": 0.11860044518642181,
+                    "TN": 2478426,
+                    "TP": 1705,
+                    "n_pred": 1777,
+                    "n_ref": 14304
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-031.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-031.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4627254509018036,
+                    "FN": 5054,
+                    "FP": 308,
+                    "IoU": 0.3010037804719072,
+                    "TN": 2485131,
+                    "TP": 2309,
+                    "n_pred": 2617,
+                    "n_ref": 7363
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-039.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-039.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5650903452799809,
+                    "FN": 6032,
+                    "FP": 1261,
+                    "IoU": 0.39381597539689134,
+                    "TN": 2480771,
+                    "TP": 4738,
+                    "n_pred": 5999,
+                    "n_ref": 10770
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-041.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-041.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.34376845835794445,
+                    "FN": 1821,
+                    "FP": 401,
+                    "IoU": 0.20756062767475036,
+                    "TN": 2489998,
+                    "TP": 582,
+                    "n_pred": 983,
+                    "n_ref": 2403
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-042.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-042.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.47902459185782187,
+                    "FN": 947,
+                    "FP": 1574,
+                    "IoU": 0.31494565217391307,
+                    "TN": 2489122,
+                    "TP": 1159,
+                    "n_pred": 2733,
+                    "n_ref": 2106
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-060.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-060.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8136611543733777,
+                    "FN": 4853,
+                    "FP": 1536,
+                    "IoU": 0.6858589831841873,
+                    "TN": 2472464,
+                    "TP": 13949,
+                    "n_pred": 15485,
+                    "n_ref": 18802
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-065.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-065.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8667837398373984,
+                    "FN": 6722,
+                    "FP": 3519,
+                    "IoU": 0.7648881950502778,
+                    "TN": 2449244,
+                    "TP": 33317,
+                    "n_pred": 36836,
+                    "n_ref": 40039
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-073.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-073.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6606304493628438,
+                    "FN": 188,
+                    "FP": 824,
+                    "IoU": 0.49323985978968454,
+                    "TN": 2490805,
+                    "TP": 985,
+                    "n_pred": 1809,
+                    "n_ref": 1173
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-081.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-081.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6173044925124792,
+                    "FN": 3034,
+                    "FP": 1566,
+                    "IoU": 0.4464500601684717,
+                    "TN": 2484492,
+                    "TP": 3710,
+                    "n_pred": 5276,
+                    "n_ref": 6744
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-086.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-086.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7557147975635973,
+                    "FN": 5786,
+                    "FP": 1032,
+                    "IoU": 0.6073485372034093,
+                    "TN": 2475438,
+                    "TP": 10546,
+                    "n_pred": 11578,
+                    "n_ref": 16332
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-092.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-092.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5438352351795157,
+                    "FN": 783,
+                    "FP": 856,
+                    "IoU": 0.3734709480122324,
+                    "TN": 2490186,
+                    "TP": 977,
+                    "n_pred": 1833,
+                    "n_ref": 1760
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-094.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-094.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5874412326025229,
+                    "FN": 8707,
+                    "FP": 156,
+                    "IoU": 0.4158702959203849,
+                    "TN": 2477629,
+                    "TP": 6310,
+                    "n_pred": 6466,
+                    "n_ref": 15017
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-098.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-098.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5108583247156153,
+                    "FN": 614,
+                    "FP": 805,
+                    "IoU": 0.34305555555555556,
+                    "TN": 2490642,
+                    "TP": 741,
+                    "n_pred": 1546,
+                    "n_ref": 1355
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-108.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-108.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5512795843756013,
+                    "FN": 3735,
+                    "FP": 929,
+                    "IoU": 0.3805286226590517,
+                    "TN": 2485273,
+                    "TP": 2865,
+                    "n_pred": 3794,
+                    "n_ref": 6600
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-116.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-116.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7931287622962854,
+                    "FN": 1940,
+                    "FP": 6514,
+                    "IoU": 0.6571776155717761,
+                    "TN": 2468142,
+                    "TP": 16206,
+                    "n_pred": 22720,
+                    "n_ref": 18146
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-122.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-122.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6065980129380706,
+                    "FN": 16978,
+                    "FP": 2543,
+                    "IoU": 0.43533597523936246,
+                    "TN": 2458231,
+                    "TP": 15050,
+                    "n_pred": 17593,
+                    "n_ref": 32028
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-126.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-126.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6322241681260946,
+                    "FN": 2835,
+                    "FP": 525,
+                    "IoU": 0.4622279129321383,
+                    "TN": 2486554,
+                    "TP": 2888,
+                    "n_pred": 3413,
+                    "n_ref": 5723
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-135.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-135.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6523062514633575,
+                    "FN": 458,
+                    "FP": 2512,
+                    "IoU": 0.48401667824878386,
+                    "TN": 2487046,
+                    "TP": 2786,
+                    "n_pred": 5298,
+                    "n_ref": 3244
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-142.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-142.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7287692916501781,
+                    "FN": 1333,
+                    "FP": 2094,
+                    "IoU": 0.5732785456356618,
+                    "TN": 2484771,
+                    "TP": 4604,
+                    "n_pred": 6698,
+                    "n_ref": 5937
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-147.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-147.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.3334880123743233,
+                    "FN": 1926,
+                    "FP": 2383,
+                    "IoU": 0.20011137924633376,
+                    "TN": 2487415,
+                    "TP": 1078,
+                    "n_pred": 3461,
+                    "n_ref": 3004
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-148.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-148.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7807750759878419,
+                    "FN": 3342,
+                    "FP": 120,
+                    "IoU": 0.6403864132128388,
+                    "TN": 2483175,
+                    "TP": 6165,
+                    "n_pred": 6285,
+                    "n_ref": 9507
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-155.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-155.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.666194188518781,
+                    "FN": 495,
+                    "FP": 1389,
+                    "IoU": 0.49946865037194477,
+                    "TN": 2489038,
+                    "TP": 1880,
+                    "n_pred": 3269,
+                    "n_ref": 2375
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-167.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-167.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5544735240413877,
+                    "FN": 3705,
+                    "FP": 687,
+                    "IoU": 0.3835789473684211,
+                    "TN": 2485677,
+                    "TP": 2733,
+                    "n_pred": 3420,
+                    "n_ref": 6438
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-171.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-171.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.06468842729970327,
+                    "FN": 9082,
+                    "FP": 374,
+                    "IoU": 0.03342532965348053,
+                    "TN": 2483019,
+                    "TP": 327,
+                    "n_pred": 701,
+                    "n_ref": 9409
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-173.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-173.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7616516618471733,
+                    "FN": 16268,
+                    "FP": 4091,
+                    "IoU": 0.6150544546967176,
+                    "TN": 2439914,
+                    "TP": 32529,
+                    "n_pred": 36620,
+                    "n_ref": 48797
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-176.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-176.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.548834840188463,
+                    "FN": 2781,
+                    "FP": 762,
+                    "IoU": 0.3782028782028782,
+                    "TN": 2487104,
+                    "TP": 2155,
+                    "n_pred": 2917,
+                    "n_ref": 4936
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-177.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-177.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.44262437919316894,
+                    "FN": 3233,
+                    "FP": 3164,
+                    "IoU": 0.28421170415128116,
+                    "TN": 2483865,
+                    "TP": 2540,
+                    "n_pred": 5704,
+                    "n_ref": 5773
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-181.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-181.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5809867629362214,
+                    "FN": 523,
+                    "FP": 1218,
+                    "IoU": 0.4094301221166893,
+                    "TN": 2489854,
+                    "TP": 1207,
+                    "n_pred": 2425,
+                    "n_ref": 1730
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-183.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-183.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7977379164089423,
+                    "FN": 1287,
+                    "FP": 1002,
+                    "IoU": 0.6635307952373952,
+                    "TN": 2485999,
+                    "TP": 4514,
+                    "n_pred": 5516,
+                    "n_ref": 5801
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-188.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-188.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6900026171159382,
+                    "FN": 11739,
+                    "FP": 2475,
+                    "IoU": 0.5267206073319348,
+                    "TN": 2462769,
+                    "TP": 15819,
+                    "n_pred": 18294,
+                    "n_ref": 27558
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-193.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-193.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7548796830390957,
+                    "FN": 3176,
+                    "FP": 1031,
+                    "IoU": 0.6062704726251755,
+                    "TN": 2482117,
+                    "TP": 6478,
+                    "n_pred": 7509,
+                    "n_ref": 9654
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-198.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-198.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7218659172251447,
+                    "FN": 10871,
+                    "FP": 708,
+                    "IoU": 0.564781056192445,
+                    "TN": 2466197,
+                    "TP": 15026,
+                    "n_pred": 15734,
+                    "n_ref": 25897
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-205.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-205.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7264559854992513,
+                    "FN": 8764,
+                    "FP": 1649,
+                    "IoU": 0.5704207920792079,
+                    "TN": 2468562,
+                    "TP": 13827,
+                    "n_pred": 15476,
+                    "n_ref": 22591
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-210.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-210.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.776955892137294,
+                    "FN": 4403,
+                    "FP": 1296,
+                    "IoU": 0.635264,
+                    "TN": 2477177,
+                    "TP": 9926,
+                    "n_pred": 11222,
+                    "n_ref": 14329
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-214.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-214.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7561281087851136,
+                    "FN": 4486,
+                    "FP": 966,
+                    "IoU": 0.6078826237054085,
+                    "TN": 2478898,
+                    "TP": 8452,
+                    "n_pred": 9418,
+                    "n_ref": 12938
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-217.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-217.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 363,
+                    "FP": 691,
+                    "IoU": 0.0,
+                    "TN": 2491748,
+                    "TP": 0,
+                    "n_pred": 691,
+                    "n_ref": 363
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-221.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-221.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0872540633019675,
+                    "FN": 10992,
+                    "FP": 1812,
+                    "IoU": 0.04561717352415027,
+                    "TN": 2479386,
+                    "TP": 612,
+                    "n_pred": 2424,
+                    "n_ref": 11604
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-222.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-222.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.3954719003282202,
+                    "FN": 8764,
+                    "FP": 261,
+                    "IoU": 0.24647240544376722,
+                    "TN": 2480825,
+                    "TP": 2952,
+                    "n_pred": 3213,
+                    "n_ref": 11716
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-224.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-224.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 37,
+                    "IoU": 0.0,
+                    "TN": 2492765,
+                    "TP": 0,
+                    "n_pred": 37,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-227.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-227.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6881458966565349,
+                    "FN": 198,
+                    "FP": 315,
+                    "IoU": 0.5245597775718258,
+                    "TN": 2491723,
+                    "TP": 566,
+                    "n_pred": 881,
+                    "n_ref": 764
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-230.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-230.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.21414066826656822,
+                    "FN": 1599,
+                    "FP": 2658,
+                    "IoU": 0.11990903452553235,
+                    "TN": 2487965,
+                    "TP": 580,
+                    "n_pred": 3238,
+                    "n_ref": 2179
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-231.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-231.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.845006032129024,
+                    "FN": 3022,
+                    "FP": 1860,
+                    "IoU": 0.731610775151182,
+                    "TN": 2474612,
+                    "TP": 13308,
+                    "n_pred": 15168,
+                    "n_ref": 16330
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-233.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-233.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.15096116123970185,
+                    "FN": 10802,
+                    "FP": 19,
+                    "IoU": 0.08164304506492405,
+                    "TN": 2481019,
+                    "TP": 962,
+                    "n_pred": 981,
+                    "n_ref": 11764
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-247.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-247.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5139422603212139,
+                    "FN": 4331,
+                    "FP": 602,
+                    "IoU": 0.3458427264288556,
+                    "TN": 2485261,
+                    "TP": 2608,
+                    "n_pred": 3210,
+                    "n_ref": 6939
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-248.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-248.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5737472869680098,
+                    "FN": 980,
+                    "FP": 3537,
+                    "IoU": 0.4022760354638084,
+                    "TN": 2485245,
+                    "TP": 3040,
+                    "n_pred": 6577,
+                    "n_ref": 4020
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-250.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-250.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7286077379271392,
+                    "FN": 888,
+                    "FP": 1995,
+                    "IoU": 0.5730786317192359,
+                    "TN": 2486049,
+                    "TP": 3870,
+                    "n_pred": 5865,
+                    "n_ref": 4758
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-251.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-251.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5441912173429683,
+                    "FN": 1355,
+                    "FP": 3565,
+                    "IoU": 0.3738067964872089,
+                    "TN": 2484945,
+                    "TP": 2937,
+                    "n_pred": 6502,
+                    "n_ref": 4292
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-253.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-253.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.787841871231041,
+                    "FN": 1266,
+                    "FP": 2217,
+                    "IoU": 0.6499497487437186,
+                    "TN": 2482852,
+                    "TP": 6467,
+                    "n_pred": 8684,
+                    "n_ref": 7733
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-254.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-254.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 2510,
+                    "FP": 4580,
+                    "IoU": 0.0,
+                    "TN": 2485712,
+                    "TP": 0,
+                    "n_pred": 4580,
+                    "n_ref": 2510
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-258.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-258.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6877192982456141,
+                    "FN": 1855,
+                    "FP": 2239,
+                    "IoU": 0.5240641711229946,
+                    "TN": 2484200,
+                    "TP": 4508,
+                    "n_pred": 6747,
+                    "n_ref": 6363
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-259.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-259.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7420758234928527,
+                    "FN": 746,
+                    "FP": 914,
+                    "IoU": 0.5899209486166008,
+                    "TN": 2488754,
+                    "TP": 2388,
+                    "n_pred": 3302,
+                    "n_ref": 3134
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-260.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-260.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.727832231593344,
+                    "FN": 10429,
+                    "FP": 1511,
+                    "IoU": 0.5721196918115034,
+                    "TN": 2464897,
+                    "TP": 15965,
+                    "n_pred": 17476,
+                    "n_ref": 26394
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-263.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-263.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6619535186088087,
+                    "FN": 2318,
+                    "FP": 1842,
+                    "IoU": 0.4947163852787562,
+                    "TN": 2484569,
+                    "TP": 4073,
+                    "n_pred": 5915,
+                    "n_ref": 6391
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-266.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-266.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 2492802,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-280.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-280.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6665972728219007,
+                    "FN": 1068,
+                    "FP": 2135,
+                    "IoU": 0.4999219359875098,
+                    "TN": 2486397,
+                    "TP": 3202,
+                    "n_pred": 5337,
+                    "n_ref": 4270
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-284.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-284.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8001937515136837,
+                    "FN": 3169,
+                    "FP": 1781,
+                    "IoU": 0.6669358094469116,
+                    "TN": 2477940,
+                    "TP": 9912,
+                    "n_pred": 11693,
+                    "n_ref": 13081
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-294.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-294.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5479204339963833,
+                    "FN": 1955,
+                    "FP": 545,
+                    "IoU": 0.37733499377334995,
+                    "TN": 2488787,
+                    "TP": 1515,
+                    "n_pred": 2060,
+                    "n_ref": 3470
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-297.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-297.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.46840970066810456,
+                    "FN": 9947,
+                    "FP": 158,
+                    "IoU": 0.3058322456550113,
+                    "TN": 2478245,
+                    "TP": 4452,
+                    "n_pred": 4610,
+                    "n_ref": 14399
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-305.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-305.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.57701317715959,
+                    "FN": 5768,
+                    "FP": 10,
+                    "IoU": 0.4054943924272044,
+                    "TN": 2483083,
+                    "TP": 3941,
+                    "n_pred": 3951,
+                    "n_ref": 9709
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-312.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-312.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6976112234580384,
+                    "FN": 18337,
+                    "FP": 803,
+                    "IoU": 0.5356397690329467,
+                    "TN": 2451584,
+                    "TP": 22078,
+                    "n_pred": 22881,
+                    "n_ref": 40415
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-318.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-318.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.33727067102287006,
+                    "FN": 1696,
+                    "FP": 941,
+                    "IoU": 0.2028415961305925,
+                    "TN": 2489494,
+                    "TP": 671,
+                    "n_pred": 1612,
+                    "n_ref": 2367
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-323.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-323.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4815245177782942,
+                    "FN": 1260,
+                    "FP": 3202,
+                    "IoU": 0.31711049892868076,
+                    "TN": 2486268,
+                    "TP": 2072,
+                    "n_pred": 5274,
+                    "n_ref": 3332
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-339.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-339.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.618059558117195,
+                    "FN": 2698,
+                    "FP": 1278,
+                    "IoU": 0.4472403725844571,
+                    "TN": 2485609,
+                    "TP": 3217,
+                    "n_pred": 4495,
+                    "n_ref": 5915
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-345.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-345.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6254556500607533,
+                    "FN": 1415,
+                    "FP": 1051,
+                    "IoU": 0.45502762430939225,
+                    "TN": 2488277,
+                    "TP": 2059,
+                    "n_pred": 3110,
+                    "n_ref": 3474
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-346.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-346.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8111174134997164,
+                    "FN": 3778,
+                    "FP": 884,
+                    "IoU": 0.6822519083969466,
+                    "TN": 2478130,
+                    "TP": 10010,
+                    "n_pred": 10894,
+                    "n_ref": 13788
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-350.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-350.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7889646849806413,
+                    "FN": 2791,
+                    "FP": 9800,
+                    "IoU": 0.6514795028648933,
+                    "TN": 2456675,
+                    "TP": 23536,
+                    "n_pred": 33336,
+                    "n_ref": 26327
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-353.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-353.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7785859533865165,
+                    "FN": 1165,
+                    "FP": 4497,
+                    "IoU": 0.6374463725427418,
+                    "TN": 2477185,
+                    "TP": 9955,
+                    "n_pred": 14452,
+                    "n_ref": 11120
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-356.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-356.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.68159253375695,
+                    "FN": 5531,
+                    "FP": 883,
+                    "IoU": 0.5169817004292492,
+                    "TN": 2479523,
+                    "TP": 6865,
+                    "n_pred": 7748,
+                    "n_ref": 12396
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-359.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-359.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6523672508501177,
+                    "FN": 1082,
+                    "FP": 247,
+                    "IoU": 0.484083850931677,
+                    "TN": 2490226,
+                    "TP": 1247,
+                    "n_pred": 1494,
+                    "n_ref": 2329
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-370.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-370.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 4064,
+                    "IoU": 0.0,
+                    "TN": 2488738,
+                    "TP": 0,
+                    "n_pred": 4064,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-382.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-382.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.12072018890200709,
+                    "FN": 3535,
+                    "FP": 2423,
+                    "IoU": 0.06423747447777603,
+                    "TN": 2486435,
+                    "TP": 409,
+                    "n_pred": 2832,
+                    "n_ref": 3944
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-385.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-385.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.39577196326459885,
+                    "FN": 793,
+                    "FP": 2694,
+                    "IoU": 0.24670555195506588,
+                    "TN": 2488173,
+                    "TP": 1142,
+                    "n_pred": 3836,
+                    "n_ref": 1935
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-391.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-391.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7669604256734287,
+                    "FN": 5305,
+                    "FP": 5907,
+                    "IoU": 0.6220079563077338,
+                    "TN": 2463140,
+                    "TP": 18450,
+                    "n_pred": 24357,
+                    "n_ref": 23755
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-394.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-394.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7419750562257207,
+                    "FN": 1110,
+                    "FP": 1414,
+                    "IoU": 0.5897935966195352,
+                    "TN": 2486649,
+                    "TP": 3629,
+                    "n_pred": 5043,
+                    "n_ref": 4739
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-395.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-395.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4648506151142355,
+                    "FN": 2645,
+                    "FP": 3445,
+                    "IoU": 0.3028048082427018,
+                    "TN": 2484067,
+                    "TP": 2645,
+                    "n_pred": 6090,
+                    "n_ref": 5290
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/MDA-399.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/MDA-399.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.629887793267596,
+                    "FN": 8668,
+                    "FP": 40,
+                    "IoU": 0.45973445836952476,
+                    "TN": 2476684,
+                    "TP": 7410,
+                    "n_pred": 7450,
+                    "n_ref": 16078
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/USZ-002.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/USZ-002.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5323313330716168,
+                    "FN": 8202,
+                    "FP": 137,
+                    "IoU": 0.36270538784868167,
+                    "TN": 2479717,
+                    "TP": 4746,
+                    "n_pred": 4883,
+                    "n_ref": 12948
+                }
+            },
+            "prediction_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_results/Dataset729_HECKTOR_GTVp/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/validation/USZ-003.nii.gz",
+            "reference_file": "/public/home/lingshan/HECKTOR2025/NNUNET_729/nnUNet_preprocessed/Dataset729_HECKTOR_GTVp/gt_segmentations/USZ-003.nii.gz"
+        }
+    ]
+}
